@@ -1,19 +1,19 @@
 ---
 import "@styles/global.css"
-const { title } = Astro.props
+const { title } = Astro.props //Astro Props es que luego se le pasará el valor que esté en las llaves
 ---
 
 <html lang='es'>
   <head>
     <meta charset='utf-8' />
     <meta name='viewport' content='width=device-width' />
-    <link rel='icon' type='image/png' href='/speedcubingcolombia.png' />
+    <link rel='icon' type='image/png' href='/speedcubingcolombia.png' /> <!-- Este es el logo de la pestaña -->
     <meta name='generator' content={Astro.generator} />
-    <title>{title}</title>
+    <title>{title}</title> <!-- Recibe el título de la pestaña del index -->
   </head>
   <body>
     <div class='flex flex-col items-center w-full'>
-        <slot />
+        <slot /> <!-- En este slot se inserta el contenido en el index -->
     </div>
   </body>
 </html>

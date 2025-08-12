@@ -1,9 +1,9 @@
 export default function LinkAlternativo({ title, url }) {
   return (
     <div className="flex flex-col items-center justify-center w-full gap-y-8">
-      <div className="flex flex-col justify-center cursor-pointer w-full max-w-md">
+      <div className="flex flex-col justify-center cursor-pointer w-full max-w-md relative">
         <a href={url}>
-          <button className="w-full h-full flex items-center justify-center gap-2 whitespace-nowrap">
+          <button className="w-[24rem] h-full flex items-center justify-center gap-2 whitespace-nowrap right-[1rem]">
             <style>
               {`
                 button {
