@@ -38,15 +38,16 @@ export default function AlternadorLinks() {
 
           <button
             onClick={() => setMostrarAlternativos(!mostrarAlternativos)}
-            className="w-full h-full flex items-center justify-center whitespace-nowrap"
+            className="w-full h-full flex items-center justify-center relative"
           >
-                <span className="font-semibold">
+                <span className="font-semibold flex-1 text-center">
                   {mostrarAlternativos ? "Volver" : "Más recursos"}
                 </span>
 
                 <img
                   src="/Icons/2222.svg"
                   alt=""
+                  className="object-contain ml-2 scale-40"
                 />
 
           </button>
