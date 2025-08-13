@@ -1,9 +1,8 @@
 export default function LinkAlternativo({ title, url, imagen }) {
   return (
-    <div className="flex flex-col w-full gap-y-8">
-      <div className="flex flex-col cursor-pointer w-full max-w-md">
+      <div className="flex flex-col justify-center p-4">
         <a href={url}>
-          <button className="w-[30rem] h-full flex justify-center items-center relative">
+          <button className="w-full py-3 px-6 flex justify-center items-center relative">
             <style>
               {`
                 button {
@@ -19,7 +18,6 @@ export default function LinkAlternativo({ title, url, imagen }) {
                   box-shadow: 0 4px 6px rgba(0, 0, 0, 0.5);
                   font-family: 'Inter', sans-serif;
                   font-weight: 500;
-                  gap: 0.75rem;
                 }
 
                 button:hover {
@@ -44,7 +42,6 @@ export default function LinkAlternativo({ title, url, imagen }) {
           </button>
         </a>
       </div>
-    </div>
   );
 }
 
