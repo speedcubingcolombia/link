@@ -12,7 +12,7 @@ export default function AlternadorLinks() {
   ];
 
   const linksAlternativos = [
-    { title: "CubeRoot", url: "https://www.cuberoot.me/" },
+    { title: "CubeSkills", url: "https://cubeskills.com" },
     { title: "CsTimer", url: "https://cstimer.net" },
     { title: "Cubolandia", url: "https://cubolandia.web.app/" },
   ];
@@ -38,7 +38,7 @@ export default function AlternadorLinks() {
 
           <button
             onClick={() => setMostrarAlternativos(!mostrarAlternativos)}
-            className="w-48 flex items-center justify-center whitespace-nowrap w-100 relative h-[6rem]"
+            className="w-full h-full flex items-center justify-center whitespace-nowrap"
           >
                 <span className="font-semibold">
                   {mostrarAlternativos ? "Volver" : "Más recursos"}
@@ -47,7 +47,6 @@ export default function AlternadorLinks() {
                 <img
                   src="/Icons/2222.svg"
                   alt=""
-                  className="scale-40"
                 />
 
           </button>
