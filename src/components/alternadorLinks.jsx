@@ -12,7 +12,7 @@ export default function AlternadorLinks() {
   ];
 
   const linksAlternativos = [
-    { title: "CubeSkills", url: "https://cubeskills.com" },
+    { title: "CubeRoot", url: "https://www.cuberoot.me/" },
     { title: "CsTimer", url: "https://cstimer.net" },
     { title: "Cubolandia", url: "https://cubolandia.web.app/" },
   ];

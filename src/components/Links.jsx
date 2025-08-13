@@ -3,7 +3,7 @@ export default function LinkAlternativo({ title, url }) {
     <div className="flex flex-col w-full gap-y-8">
       <div className="flex flex-col cursor-pointer w-full max-w-md">
         <a href={url}>
-          <button className="w-full h-full flex justify-center items-center relative">
+          <button className="w-[30rem] h-full flex justify-center items-center relative">
             <style>
               {`
                 button {
