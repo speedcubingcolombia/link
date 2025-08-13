@@ -1,4 +1,4 @@
-export default function LinkAlternativo({ title, url }) {
+export default function LinkAlternativo({ title, url, imagen }) {
   return (
     <div className="flex flex-col w-full gap-y-8">
       <div className="flex flex-col cursor-pointer w-full max-w-md">
@@ -37,9 +37,9 @@ export default function LinkAlternativo({ title, url }) {
             </style>
             <span className="font-semibold flex-1 text-center">{title}</span>
             <img
-              src="/Icons/2222.svg"
+              src={imagen}
               alt=""
-              className="object-contain ml-2 scale-40"
+              className="object-contain ml-2 scale-100"
             />
           </button>
         </a>
