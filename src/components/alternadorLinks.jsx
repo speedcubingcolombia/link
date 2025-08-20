@@ -29,16 +29,14 @@ export default function AlternadorLinks() {
 
   return (
     
-      <div className="flex flex-col items-center gap-y-8">
+      <div className="flex flex-col">
         {linksParaMostrar.map((link, index) => (
           <LinkAlternativo key={index} title={link.title} url={link.url} imagen={link.imagen} />
         ))}
 
-        <div className="flex flex-col justify-center cursor-pointer w-full max-w-md">
-
           <button
             onClick={() => setMostrarAlternativos(!mostrarAlternativos)}
-            className="w-full h-full flex items-center justify-center relative"
+            className="w-full md:w-[30rem] h-full flex items-center justify-center relative"
           >
                 <span className="font-semibold flex-1 text-center">
                   {mostrarAlternativos ? "Volver" : "Más recursos"}
@@ -51,8 +49,6 @@ export default function AlternadorLinks() {
                 />
 
           </button>
-        </div>
       </div>
-    
   );
 }
